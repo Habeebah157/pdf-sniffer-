@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Sniffer",
+  "version": "1.0",
+  "description": "Detects and logs PDF URLs in network requests.",
+  "permissions": [
+    "webRequest",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Open PDF Sniffer"
+  }
+}
